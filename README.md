@@ -11,7 +11,9 @@ Allen University, Columbia, South Carolina, USA
 
 I work on dynamical systems, ergodic theory, computer-assisted proofs, stochastic control and reinforcement learning. I prove the existence of periodic orbits in chaotic systems, and I compute Lyapunov exponents and invariant densities with proved error bounds. The programs and data of my recent papers are in this account, so that a reader can run the computer-assisted proofs again.
 
-I also write on the thermodynamic formalism, random matrix products, impact oscillators with friction, and inventory control with an unknown demand distribution.
+I also write on the thermodynamic formalism, random matrix products, impact oscillators with friction, and inventory control with an unknown demand distribution. Since my years at the Illinois Institute of Technology I study a stochastic version of the DICE climate-economy model, portfolio optimization under market impact, and reinforcement learning for these problems.
+
+At Allen University I chair the Department of Mathematics and lead the Academic Catalog of the university.
 
 [Allen University](https://allenuniversity.edu/mathematics-and-natural-sciences) · [ORCID](https://orcid.org/0009-0009-0731-0718) · [Google Scholar](https://scholar.google.com/citations?user=dSdyXGMAAAAJ&hl=en) · [arXiv](https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=Thiam%2C+Abdoulaye&terms-0-field=author&terms-1-operator=NOT&terms-1-term=Hadji&terms-1-field=author&classification-mathematics=y&classification-physics_archives=all&classification-include_cross_list=include&date-filter_by=all_dates&abstracts=hide&size=50&order=-announced_date_first) · [ResearchGate](https://www.researchgate.net/profile/Abdoulaye_Thiam6) · [SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3200933) · [LinkedIn](https://www.linkedin.com/in/abdoulaye-thiam-ph-d-503761236/) · [Facebook](https://www.facebook.com/Laythiam) · [Mathematics Genealogy](https://mathgenealogy.org/id.php?id=274995)<br>
 [athiam@allenuniversity.edu](mailto:athiam@allenuniversity.edu)
@@ -108,8 +110,8 @@ Earlier working papers on the same subject, with the same coauthors:
 |:---|:---|:---|
 | since 2025 | Chair, Department of Mathematics | Allen University |
 | since 2023 | Assistant Professor of Mathematics | Allen University |
-| 2023 | Visiting Assistant Professor | North Park University, Chicago |
-| 2021 to 2023 | Postdoctoral Research Associate, Applied Mathematics | Illinois Institute of Technology, Chicago |
+| 2023 | Visiting Assistant Professor. Research on the stochastic DICE model, reinforcement learning and portfolio optimization | North Park University, Chicago |
+| 2021 to 2023 | Postdoctoral Research Associate, Applied Mathematics. Research on the stochastic DICE model, reinforcement learning and portfolio optimization | Illinois Institute of Technology, Chicago |
 | 2021 | Ph.D. in Mathematics | The University of Texas at Dallas |
 | 2016 | Master's degree in Applied Mathematics | Université Laval, Québec |
 | 2013 | Postgraduate Diploma in Mathematics | Abdus Salam International Centre for Theoretical Physics (ICTP), Trieste |
@@ -132,10 +134,14 @@ Earlier working papers on the same subject, with the same coauthors:
 
 | Subject | Contents | Language |
 |:---|:---|:---|
-| [Lorenz equations](https://github.com/Abdoulaye2210/Rigorous-numerical-method-Lorenz) | Proofs of equilibria with radii polynomials and interval arithmetic | MATLAB, INTLAB |
-| [FitzHugh-Nagumo equations](https://github.com/Abdoulaye2210/Rigorous-numerical-method-FitzHugh-Nagumo-equation) | Proofs of equilibria with radii polynomials and interval arithmetic | MATLAB, INTLAB |
-| [Michelson equation](https://github.com/Abdoulaye2210/Computer-Assisted-Proofs-for-Solving-Differential-Equations--Michelson-equation) | Periodic solutions by Fourier series, Newton's method and continuation | MATLAB |
-| [Optimal control](https://github.com/Abdoulaye2210/Optimal-Control-Problem) | Upwind finite differences for a Hamilton-Jacobi-Bellman equation | Python |
-| [Oscillator between two walls with dry friction](https://github.com/Abdoulaye2210/Numerical-simulation-of-a-mechanical-sytem-with-reflecting-boundary-and-dry-friction) | Simulation of the motion with impacts under a growing force | Maple |
+| [Optimal control in a double well](https://github.com/Abdoulaye2210/Double-Well-Optimal-Control) | The passage from one stable state to another with the least effort, by dynamic programming and by Pontryagin's principle | Python |
+| [Upwind scheme for Hamilton-Jacobi-Bellman equations](https://github.com/Abdoulaye2210/HJB-Upwind-Scheme) | A monotone finite difference scheme in matrix form, with and without noise, tested against an exact solution | Python |
+| [DICE-2016R with uncertain productivity](https://github.com/Abdoulaye2210/Stochastic-DICE-Model) | The climate-economy model of Nordhaus: optimal policy, social cost of carbon, and simulation under uncertainty | Python |
+| [Climate economics with Epstein-Zin utility](https://github.com/Abdoulaye2210/Climate-Economics-Epstein-Zin) | A stochastic model with seven climate variables, and its formulation as a problem of reinforcement learning | Python |
+| [Oscillator with dry friction between two walls](https://github.com/Abdoulaye2210/Oscillator-with-Dry-Friction-and-Walls) | Exact computation of the motion from one event to the next | Python, Maple |
+| [Michelson equation](https://github.com/Abdoulaye2210/Michelson-Equation-Periodic-Solutions) | Periodic solutions by Fourier series, Newton's method and continuation | Python, MATLAB |
+| [Lorenz equations](https://github.com/Abdoulaye2210/Lorenz-Equilibria-Radii-Polynomials) | Proofs of the equilibria with radii polynomials and interval arithmetic | Python, MATLAB |
+| [FitzHugh-Nagumo equations](https://github.com/Abdoulaye2210/FitzHugh-Nagumo-Radii-Polynomials) | Proofs of the equilibria along a branch, with interval arithmetic | Python, MATLAB |
+| [Statistical learning](https://github.com/Abdoulaye2210/Statistical-Learning-with-Python) | Regression, splines and decision trees programmed from their formulas | Python |
 
 The recent programs are written in Python and C. The proofs use ball arithmetic (Arb, through python-flint) and interval arithmetic (MPFR and mpmath).

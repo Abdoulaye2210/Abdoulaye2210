@@ -69,6 +69,20 @@ For an explicit model of the Lorenz attractor, the largest Lyapunov exponent is 
 
 </td>
 </tr>
+<tr></tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Abdoulaye2210/Vibro-Impact-Systems-with-Coulomb-Friction"><img src="images/vibro-impact.png" width="400" alt="Orbits of the motions that never stop, a proved invariant curve and a chain of five islands"></a>
+
+**[Vibro-impact systems with Coulomb friction](https://github.com/Abdoulaye2210/Vibro-Impact-Systems-with-Coulomb-Friction)**
+
+A particle on a rough floor is driven by a periodic force and hits two walls. Friction takes energy from every motion, yet the motions that never stop form islands of invariant curves, as in a conservative system. The paper proves this. It also proves chaos among the motions that stop and among those that never stop.
+
+<sub>In the figure: the states of the motions once per period. The thick curve is proved to be invariant, so every motion that starts inside it never stops.</sub>
+
+</td>
+</tr>
 </table>
 
 ## Journal article
@@ -129,6 +143,8 @@ Two other working papers on the subject, with the same coauthors:
 | 1 | Quantitative Hölder Regularity, Concentration, and Spectral Applications for Lyapunov Exponents of Random GL(2, ℝ) Cocycles, with Extensions to GL(d, ℝ) | [2604.24057](https://arxiv.org/abs/2604.24057) |
 | 2 | Quantitative Analyticity for Lyapunov Exponents of Random Products of Matrices with Explicit Polydiscs and Cauchy Coefficient Bounds | [2604.25168](https://arxiv.org/abs/2604.25168) |
 | 3 | Mixed Global Dynamics of the Forced Vibro-Impact Oscillator with Coulomb Friction and its Symplectic Structure, KAM Tori, and Persistence | [2605.05605](https://arxiv.org/abs/2605.05605) |
+
+Paper 3 is the first, shorter version of *Global and Mixed Dynamics of Vibro-Impact Systems with Coulomb Friction Through Conservative Structures, KAM Theory, and Dissipative Mechanisms* (2026). The [programs and data](https://github.com/Abdoulaye2210/Vibro-Impact-Systems-with-Coulomb-Friction) belong to the new version.
 
 ## Positions and education
 

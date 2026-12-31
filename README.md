@@ -104,7 +104,10 @@ Programs, figures and data: **[Inventory control driven by demand data](https://
 </tr>
 </table>
 
-A second working paper on the subject, with the same coauthors: [Optimality of Base Stock Policy under Unknown Demand Distributions: New Results and a New Method](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3858415), SSRN 3858415, 2021.
+Two other working papers on the subject, with the same coauthors:
+
+1. [Optimality of Base Stock Policy under Unknown Demand Distributions: New Results and a New Method](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3858415), SSRN 3858415, 2021.
+2. [Inventory Control with Demand Learning from Sales Observations](https://www.researchgate.net/publication/353168778_Inventory_Control_with_Demand_Learning_from_Sales_Observations), ICDRiA Technical Report, The University of Texas at Dallas, 2021.
 
 ## Preprints on arXiv
 
@@ -139,7 +142,13 @@ A second working paper on the subject, with the same coauthors: [Optimality of B
 | 2016 | Master's degree in Applied Mathematics | Université Laval, Québec |
 | 2013 | Postgraduate Diploma in Mathematics | Abdus Salam International Centre for Theoretical Physics (ICTP), Trieste |
 
-**Theses.** *On Inventory Control Problems with Learning*, Ph.D. thesis, The University of Texas at Dallas, 2021 (advisors: Alain Bensoussan and Janos Turi). [*A Rigorous Numerical Method for the Proof of Galaktionov-Svirshchevskii's Conjecture*](https://core.ac.uk/works/115488778), master's thesis, Université Laval, 2016 (advisor: Jean-Philippe Lessard).
+**Theses**
+
+1. *On Inventory Control Problems with Learning*, Ph.D. thesis, The University of Texas at Dallas, 2021. Advisors: Alain Bensoussan and Janos Turi.
+2. [*A Rigorous Numerical Method for the Proof of Galaktionov-Svirshchevskii's Conjecture*](https://core.ac.uk/works/115488778), master's thesis, Université Laval, 2016. Advisor: Jean-Philippe Lessard.
+3. [*Hyperbolic Dynamics and Markov Partitions for Axiom A Diffeomorphisms*](https://doi.org/10.13140/RG.2.2.20037.82400), Postgraduate Diploma dissertation, ICTP, Trieste, 2013. Advisor: Stefano Luzzatto.
+4. [*La Théorie Ergodique des Difféomorphismes d'Anosov*](https://doi.org/10.13140/RG.2.2.26329.28004), Master II thesis, AIMS Sénégal, 2012. Advisor: Jean-Christophe Yoccoz.
+5. [*Résolution Numérique de l'Équation des Ondes : Méthode des Éléments Finis et Schémas en Temps*](https://doi.org/10.13140/RG.2.2.29663.42400), mémoire de maîtrise with Ababacar Diop and Mouhamadou Lamine Niang, Université Gaston Berger de Saint-Louis, Sénégal, 2009. Advisor: Abdou Sène.
 
 ## Grants and service
 

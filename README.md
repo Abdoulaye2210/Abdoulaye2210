@@ -47,6 +47,7 @@ Search and computer-assisted proofs for 730 periodic orbits of recurrent network
 
 </td>
 </tr>
+<tr></tr>
 <tr>
 <td width="50%" valign="top">
 

@@ -1,16 +1,111 @@
-## Hi there 👋
+# Abdoulaye Thiam
 
-<!--
-**Abdoulaye2210/Abdoulaye2210** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/lorenz-attractor-dark.png">
+  <img src="figures/lorenz-attractor.png" align="right" width="370" alt="An orbit of the Lorenz equations and its crossings of the plane z = 27">
+</picture>
 
-Here are some ideas to get you started:
+**Assistant Professor of Mathematics**<br>
+**Chair, Department of Mathematics**<br>
+Allen University, Columbia, South Carolina, USA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I work on dynamical systems, ergodic theory, computer-assisted proofs and stochastic control. I prove the existence of periodic orbits in chaotic systems, and I compute Lyapunov exponents and invariant densities with proved error bounds. The programs and data of my recent papers are in this account, so that a reader can run the computer-assisted proofs again.
+
+I also write on the thermodynamic formalism, random matrix products, impact oscillators with friction, and inventory control with an unknown demand distribution.
+
+Ph.D. in Mathematics, The University of Texas at Dallas, 2021.
+
+[Allen University](https://allenuniversity.edu/mathematics-and-natural-sciences) · [ResearchGate](https://www.researchgate.net/profile/Abdoulaye_Thiam6) · [SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3200933) · [Mathematics Genealogy](https://mathgenealogy.org/id.php?id=274995)<br>
+[athiam@allenuniversity.edu](mailto:athiam@allenuniversity.edu)
+
+<br clear="right">
+
+## Papers with programs and data
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Abdoulaye2210/Crossing-Periodic-Orbits"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/chua-dark.png"><img src="figures/chua.png" width="400" alt="A proved periodic orbit of Chua's circuit over the double scroll"></picture></a>
+
+**[Crossing periodic orbits of piecewise-smooth systems](https://github.com/Abdoulaye2210/Crossing-Periodic-Orbits)**
+
+Computer-assisted proofs of 61 periodic orbits of a Filippov system, of Chua's circuit and of the Lorenz system with a relay, with certified itineraries and Floquet multipliers.
+
+<sub>In the figure: a proved orbit of Chua's circuit over the double scroll.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Abdoulaye2210/Periodic-Orbits-Recurrent-Networks"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/network-dark.png"><img src="figures/network.png" width="400" alt="A proved periodic orbit of a random recurrent network with 24 units"></picture></a>
+
+**[Unstable periodic orbits of chaotic recurrent networks](https://github.com/Abdoulaye2210/Periodic-Orbits-Recurrent-Networks)**
+
+Search and computer-assisted proofs for 730 periodic orbits of recurrent networks with 3 to 96 units, among them a network trained on the Lorenz system.
+
+<sub>In the figure: a proved orbit of a random network with 24 units, on two principal components.</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Abdoulaye2210/Lorenz-Maps-Regularity-and-Response"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/lorenz-map-dark.png"><img src="figures/lorenz-map.png" width="400" alt="A Lorenz map and its invariant density"></picture></a>
+
+**[Regularity and response for Lorenz maps](https://github.com/Abdoulaye2210/Lorenz-Maps-Regularity-and-Response)**
+
+The invariant density of an expanding Lorenz map has exactly as many integrable derivatives as the reciprocal of the exponent of the map at its discontinuity, fractions included. The density and the Lyapunov exponent have Taylor expansions in the parameter of every order below this number.
+
+<sub>In the figure: the map fitted to the Lorenz equations, and its invariant density.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Abdoulaye2210/Lorenz-Attractor-Certified-Statistics"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/central-limit-dark.png"><img src="figures/central-limit.png" width="400" alt="Simulated values of the Lyapunov exponent and the certified normal law"></picture></a>
+
+**[Certified statistics for a model of the Lorenz attractor](https://github.com/Abdoulaye2210/Lorenz-Attractor-Certified-Statistics)**
+
+For an explicit model of the Lorenz attractor, the largest Lyapunov exponent is proved to lie in [0.90563248, 0.90563263]. The paper also proves exponential mixing and a central limit theorem.
+
+<sub>In the figure: simulated values of the exponent, and the certified normal law.</sub>
+
+</td>
+</tr>
+</table>
+
+## Journal article
+
+Alain Bensoussan, Suresh P. Sethi, Abdoulaye Thiam and Janos Turi, [Optimality of Base-Stock Policy Under Unknown General Demand Distributions: New Methods, New Results, and Computations](https://doi.org/10.1177/10591478251345135), *Production and Operations Management* 34 (2025), no. 11, 3701–3722.
+
+## Preprints on arXiv
+
+**Thermodynamic formalism for hyperbolic dynamical systems, a series in six parts (2026)**
+
+| Part | Title | arXiv |
+|:---:|:---|:---:|
+| I | Gibbs Measures on Subshifts of Finite Type: Five Equivalent Characterizations with Explicit Constants | [2604.17528](https://arxiv.org/abs/2604.17528) |
+| II | The Convex-Analytic Structure of Thermodynamic Equilibrium: Pressure, Subdifferentials, and Phase Transitions | [2604.17531](https://arxiv.org/abs/2604.17531) |
+| III | Uniform Hyperbolicity and Symbolic Dynamics: Markov Partitions, Shadowing, and the Coding of Axiom A Diffeomorphisms | [2604.17608](https://arxiv.org/abs/2604.17608) |
+| IV | Transfer Operators and SRB Measures for Axiom A Diffeomorphisms: Spectral Gap, Structural Stability, and the Gibbs Equivalence Theorem | [2604.18929](https://arxiv.org/abs/2604.18929) |
+| V | Statistical Limit Theorems for Axiom A Diffeomorphisms: Exponential Mixing, Central Limit Theorem, and Large Deviations | [2604.18930](https://arxiv.org/abs/2604.18930) |
+| VI | Multifractal Analysis, Livšic Rigidity, and Fluctuation Theorems for Axiom A Diffeomorphisms: The Pesin Formula and the Gallavotti-Cohen Symmetry | [2604.18931](https://arxiv.org/abs/2604.18931) |
+
+**Random matrix products and impact oscillators (2026)**
+
+| No. | Title | arXiv |
+|:---:|:---|:---:|
+| 1 | Quantitative Hölder Regularity, Concentration, and Spectral Applications for Lyapunov Exponents of Random GL(2, ℝ) Cocycles, with Extensions to GL(d, ℝ) | [2604.24057](https://arxiv.org/abs/2604.24057) |
+| 2 | Quantitative Analyticity for Lyapunov Exponents of Random Products of Matrices with Explicit Polydiscs and Cauchy Coefficient Bounds | [2604.25168](https://arxiv.org/abs/2604.25168) |
+| 3 | Mixed Global Dynamics of the Forced Vibro-Impact Oscillator with Coulomb Friction and its Symplectic Structure, KAM Tori, and Persistence | [2605.05605](https://arxiv.org/abs/2605.05605) |
+
+## Other programs in this account
+
+| Subject | Contents | Language |
+|:---|:---|:---|
+| [Lorenz equations](https://github.com/Abdoulaye2210/Rigorous-numerical-method-Lorenz) | Proofs of equilibria with radii polynomials and interval arithmetic | MATLAB, INTLAB |
+| [FitzHugh-Nagumo equations](https://github.com/Abdoulaye2210/Rigorous-numerical-method-FitzHugh-Nagumo-equation) | Proofs of equilibria with radii polynomials and interval arithmetic | MATLAB, INTLAB |
+| [Michelson equation](https://github.com/Abdoulaye2210/Computer-Assisted-Proofs-for-Solving-Differential-Equations--Michelson-equation) | Periodic solutions by Fourier series, Newton's method and continuation | MATLAB |
+| [Optimal control](https://github.com/Abdoulaye2210/Optimal-Control-Problem) | Upwind finite differences for a Hamilton-Jacobi-Bellman equation | Python |
+| [Oscillator between two walls with dry friction](https://github.com/Abdoulaye2210/Numerical-simulation-of-a-mechanical-sytem-with-reflecting-boundary-and-dry-friction) | Simulation of the motion with impacts under a growing force | Maple |
+
+The recent programs are written in Python and C. The proofs use ball arithmetic (Arb, through python-flint) and interval arithmetic (MPFR and mpmath).

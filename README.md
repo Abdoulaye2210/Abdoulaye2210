@@ -132,16 +132,114 @@ Earlier working papers on the same subject, with the same coauthors:
 
 ## Other programs in this account
 
-| Subject | Contents | Language |
-|:---|:---|:---|
-| [Optimal control in a double well](https://github.com/Abdoulaye2210/Double-Well-Optimal-Control) | The passage from one stable state to another with the least effort, by dynamic programming and by Pontryagin's principle | Python |
-| [Upwind scheme for Hamilton-Jacobi-Bellman equations](https://github.com/Abdoulaye2210/HJB-Upwind-Scheme) | A monotone finite difference scheme in matrix form, with and without noise, tested against an exact solution | Python |
-| [DICE-2016R with uncertain productivity](https://github.com/Abdoulaye2210/Stochastic-DICE-Model) | The climate-economy model of Nordhaus: optimal policy, social cost of carbon, and simulation under uncertainty | Python |
-| [Climate economics with Epstein-Zin utility](https://github.com/Abdoulaye2210/Climate-Economics-Epstein-Zin) | A stochastic model with seven climate variables, and its formulation as a problem of reinforcement learning | Python |
-| [Oscillator with dry friction between two walls](https://github.com/Abdoulaye2210/Oscillator-with-Dry-Friction-and-Walls) | Exact computation of the motion from one event to the next | Python, Maple |
-| [Michelson equation](https://github.com/Abdoulaye2210/Michelson-Equation-Periodic-Solutions) | Periodic solutions by Fourier series, Newton's method and continuation | Python, MATLAB |
-| [Lorenz equations](https://github.com/Abdoulaye2210/Lorenz-Equilibria-Radii-Polynomials) | Proofs of the equilibria with radii polynomials and interval arithmetic | Python, MATLAB |
-| [FitzHugh-Nagumo equations](https://github.com/Abdoulaye2210/FitzHugh-Nagumo-Radii-Polynomials) | Proofs of the equilibria along a branch, with interval arithmetic | Python, MATLAB |
-| [Statistical learning](https://github.com/Abdoulaye2210/Statistical-Learning-with-Python) | Regression, splines and decision trees programmed from their formulas | Python |
+<table>
+<tr>
+<td width="33%" valign="top">
 
-The recent programs are written in Python and C. The proofs use ball arithmetic (Arb, through python-flint) and interval arithmetic (MPFR and mpmath).
+<a href="https://github.com/Abdoulaye2210/Stochastic-DICE-Model"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/dice-dark.png"><img src="figures/dice.png" width="260" alt="Temperature above 1900 under two policies"></picture></a>
+
+**[DICE model with uncertain productivity](https://github.com/Abdoulaye2210/Stochastic-DICE-Model)**
+
+The climate-economy model of Nordhaus: optimal policy, social cost of carbon, simulation.
+
+<sub>In the figure: temperature above 1900 under two policies.</sub>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/Abdoulaye2210/Climate-Economics-Epstein-Zin"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/climate-dark.png"><img src="figures/climate.png" width="260" alt="Simulated temperature with and without abatement"></picture></a>
+
+**[Climate economics with Epstein-Zin utility](https://github.com/Abdoulaye2210/Climate-Economics-Epstein-Zin)**
+
+A stochastic model with seven climate variables, written as a problem of reinforcement learning.
+
+<sub>In the figure: simulated temperature with and without abatement.</sub>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/Abdoulaye2210/Double-Well-Optimal-Control"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/double-well-dark.png"><img src="figures/double-well.png" width="260" alt="The value function and the optimal path"></picture></a>
+
+**[Optimal control in a double well](https://github.com/Abdoulaye2210/Double-Well-Optimal-Control)**
+
+The passage from one stable state to another with the least effort, computed by two methods.
+
+<sub>In the figure: the value function and the optimal path.</sub>
+
+</td>
+</tr>
+<tr></tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="https://github.com/Abdoulaye2210/HJB-Upwind-Scheme"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/upwind-dark.png"><img src="figures/upwind.png" width="260" alt="The optimal control and the optimal paths"></picture></a>
+
+**[Upwind scheme for the Hamilton-Jacobi-Bellman equation](https://github.com/Abdoulaye2210/HJB-Upwind-Scheme)**
+
+A monotone scheme in matrix form, with and without noise, tested against an exact solution.
+
+<sub>In the figure: the optimal control and the optimal paths.</sub>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/Abdoulaye2210/Oscillator-with-Dry-Friction-and-Walls"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/oscillator-dark.png"><img src="figures/oscillator.png" width="260" alt="Two motions, each the mirror image of the other"></picture></a>
+
+**[Oscillator with dry friction between two walls](https://github.com/Abdoulaye2210/Oscillator-with-Dry-Friction-and-Walls)**
+
+Exact motion from one event to the next, loss of symmetry and grazing.
+
+<sub>In the figure: two motions, each the mirror image of the other.</sub>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/Abdoulaye2210/Michelson-Equation-Periodic-Solutions"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/michelson-dark.png"><img src="figures/michelson.png" width="260" alt="Forty orbits of one branch, coloured by their period"></picture></a>
+
+**[Periodic solutions of the Michelson equation](https://github.com/Abdoulaye2210/Michelson-Equation-Periodic-Solutions)**
+
+Fourier series, Newton's method and continuation along a branch of solutions.
+
+<sub>In the figure: forty orbits of one branch, coloured by their period.</sub>
+
+</td>
+</tr>
+<tr></tr>
+<tr>
+<td width="33%" valign="top">
+
+<a href="https://github.com/Abdoulaye2210/Lorenz-Equilibria-Radii-Polynomials"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/lorenz-equilibria-dark.png"><img src="figures/lorenz-equilibria.png" width="260" alt="The interval on which the three polynomials are negative"></picture></a>
+
+**[Equilibria of the Lorenz equations](https://github.com/Abdoulaye2210/Lorenz-Equilibria-Radii-Polynomials)**
+
+Proofs with radii polynomials and interval arithmetic.
+
+<sub>In the figure: the interval on which the three polynomials are negative.</sub>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/Abdoulaye2210/FitzHugh-Nagumo-Radii-Polynomials"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/fitzhugh-nagumo-dark.png"><img src="figures/fitzhugh-nagumo.png" width="260" alt="The phase plane and the three equilibria"></picture></a>
+
+**[Equilibria of the FitzHugh-Nagumo equations](https://github.com/Abdoulaye2210/FitzHugh-Nagumo-Radii-Polynomials)**
+
+Proofs of the equilibria along a branch, with interval arithmetic.
+
+<sub>In the figure: the phase plane and the three equilibria.</sub>
+
+</td>
+<td width="33%" valign="top">
+
+<a href="https://github.com/Abdoulaye2210/Statistical-Learning-with-Python"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/decision-tree-dark.png"><img src="figures/decision-tree.png" width="260" alt="A decision tree on the Iris data"></picture></a>
+
+**[Statistical learning](https://github.com/Abdoulaye2210/Statistical-Learning-with-Python)**
+
+Regression, splines and decision trees programmed from their formulas.
+
+<sub>In the figure: a decision tree on the Iris data.</sub>
+
+</td>
+</tr>
+</table>
+
+The programs are written in Python and C, some also in MATLAB or Maple. The proofs use ball arithmetic (Arb, through python-flint) and interval arithmetic (MPFR, mpmath and INTLAB).

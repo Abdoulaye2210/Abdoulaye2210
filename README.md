@@ -76,7 +76,28 @@ For an explicit model of the Lorenz attractor, the largest Lyapunov exponent is 
 
 ## Journal article
 
-Alain Bensoussan, Suresh P. Sethi, Abdoulaye Thiam and Janos Turi, [Optimality of Base-Stock Policy Under Unknown General Demand Distributions: New Methods, New Results, and Computations](https://doi.org/10.1177/10591478251345135), *Production and Operations Management* 34 (2025), no. 11, 3701–3722.
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Abdoulaye2210/Base-Stock-Policy-with-Unknown-Demand"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/base-stock-dark.png"><img src="figures/base-stock.png" width="400" alt="Thirty periods of an inventory, with the orders and the base-stock level"></picture></a>
+
+</td>
+<td width="50%" valign="top">
+
+**[Optimality of Base-Stock Policy Under Unknown General Demand Distributions: New Methods, New Results, and Computations](https://doi.org/10.1177/10591478251345135)**
+
+Alain Bensoussan, Suresh P. Sethi, Abdoulaye Thiam and Janos Turi. *Production and Operations Management* 34 (2025), no. 11, 3701–3722.
+
+Program: **[Base-stock policy with an unknown demand](https://github.com/Abdoulaye2210/Base-Stock-Policy-with-Unknown-Demand)**
+
+The shop learns the distribution of the demand with Bayes' rule. The program computes the optimal base-stock level for each belief and simulates the inventory.
+
+<sub>In the figure: thirty periods of the inventory, the orders and the base-stock level.</sub>
+
+</td>
+</tr>
+</table>
 
 Earlier working papers on the same subject, with the same coauthors:
 

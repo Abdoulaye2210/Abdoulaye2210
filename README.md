@@ -1,9 +1,6 @@
 # Abdoulaye Thiam
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="figures/lorenz-attractor-dark.png">
-  <img src="figures/lorenz-attractor.png" align="right" width="370" alt="An orbit of the Lorenz equations and its crossings of the plane z = 27">
-</picture>
+<img src="images/lorenz-attractor.png" align="right" width="380" alt="An orbit of the Lorenz equations and its crossings of the plane z = 27">
 
 **Assistant Professor of Mathematics**<br>
 **Chair, Department of Mathematics**<br>
@@ -26,24 +23,24 @@ At Allen University I chair the Department of Mathematics and lead the Academic 
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Abdoulaye2210/Crossing-Periodic-Orbits"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/chua-dark.png"><img src="figures/chua.png" width="400" alt="A proved periodic orbit of Chua's circuit over the double scroll"></picture></a>
+<a href="https://github.com/Abdoulaye2210/Crossing-Periodic-Orbits"><img src="images/chua.png" width="400" alt="A proved periodic orbit of Chua's circuit over the double scroll"></a>
 
 **[Crossing periodic orbits of piecewise-smooth systems](https://github.com/Abdoulaye2210/Crossing-Periodic-Orbits)**
 
 Computer-assisted proofs of 61 periodic orbits of a Filippov system, of Chua's circuit and of the Lorenz system with a relay, with certified itineraries and Floquet multipliers.
 
-<sub>In the figure: a proved orbit of Chua's circuit over the double scroll.</sub>
+<sub>In the figure: the proved orbit D<sub>9</sub> of Chua's circuit, coloured by region, over the double scroll.</sub>
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Abdoulaye2210/Periodic-Orbits-Recurrent-Networks"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/network-dark.png"><img src="figures/network.png" width="400" alt="A proved periodic orbit of a random recurrent network with 24 units"></picture></a>
+<a href="https://github.com/Abdoulaye2210/Periodic-Orbits-Recurrent-Networks"><img src="images/network.png" width="400" alt="A proved periodic orbit of a random recurrent network with 24 units"></a>
 
 **[Unstable periodic orbits of chaotic recurrent networks](https://github.com/Abdoulaye2210/Periodic-Orbits-Recurrent-Networks)**
 
 Search and computer-assisted proofs for 730 periodic orbits of recurrent networks with 3 to 96 units, among them a network trained on the Lorenz system.
 
-<sub>In the figure: a proved orbit of a random network with 24 units, on two principal components.</sub>
+<sub>In the figure: a proved orbit of a random network with 24 units, on two principal components. Its five loops spell the word AABAC.</sub>
 
 </td>
 </tr>
@@ -51,18 +48,18 @@ Search and computer-assisted proofs for 730 periodic orbits of recurrent network
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Abdoulaye2210/Lorenz-Maps-Regularity-and-Response"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/lorenz-map-dark.png"><img src="figures/lorenz-map.png" width="400" alt="A Lorenz map and its invariant density"></picture></a>
+<a href="https://github.com/Abdoulaye2210/Lorenz-Maps-Regularity-and-Response"><img src="images/lorenz-map.png" width="400" alt="A Lorenz map and its invariant density"></a>
 
 **[Regularity and response for Lorenz maps](https://github.com/Abdoulaye2210/Lorenz-Maps-Regularity-and-Response)**
 
 The invariant density of an expanding Lorenz map has exactly as many integrable derivatives as the reciprocal of the exponent of the map at its discontinuity, fractions included. The density and the Lyapunov exponent have Taylor expansions in the parameter of every order below this number.
 
-<sub>In the figure: the map fitted to the Lorenz equations, and its invariant density.</sub>
+<sub>In the figure: the map fitted to the Lorenz equations, its invariant density, and the histogram of the flow.</sub>
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Abdoulaye2210/Lorenz-Attractor-Certified-Statistics"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/central-limit-dark.png"><img src="figures/central-limit.png" width="400" alt="Simulated values of the Lyapunov exponent and the certified normal law"></picture></a>
+<a href="https://github.com/Abdoulaye2210/Lorenz-Attractor-Certified-Statistics"><img src="images/central-limit.png" width="400" alt="Simulated values of the Lyapunov exponent and the certified normal law"></a>
 
 **[Certified statistics for a model of the Lorenz attractor](https://github.com/Abdoulaye2210/Lorenz-Attractor-Certified-Statistics)**
 
@@ -80,29 +77,34 @@ For an explicit model of the Lorenz attractor, the largest Lyapunov exponent is 
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Abdoulaye2210/Base-Stock-Policy-with-Unknown-Demand"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/base-stock-dark.png"><img src="figures/base-stock.png" width="400" alt="Thirty periods of an inventory, with the orders and the base-stock level"></picture></a>
-
-</td>
-<td width="50%" valign="top">
+<a href="https://github.com/Abdoulaye2210/Base-Stock-Policy-with-Unknown-Demand"><img src="images/base-stock.png" width="400" alt="Thirty periods of an inventory, with the orders and the base-stock level"></a>
 
 **[Optimality of Base-Stock Policy Under Unknown General Demand Distributions: New Methods, New Results, and Computations](https://doi.org/10.1177/10591478251345135)**
 
 Alain Bensoussan, Suresh P. Sethi, Abdoulaye Thiam and Janos Turi. *Production and Operations Management* 34 (2025), no. 11, 3701–3722.
 
-Program: **[Base-stock policy with an unknown demand](https://github.com/Abdoulaye2210/Base-Stock-Policy-with-Unknown-Demand)**
-
-The shop learns the distribution of the demand with Bayes' rule. The program computes the optimal base-stock level for each belief and simulates the inventory.
+Programs, figures and data: **[Base-stock policy with an unknown demand](https://github.com/Abdoulaye2210/Base-Stock-Policy-with-Unknown-Demand)**. The shop learns the distribution of the demand with Bayes' rule. The program computes the optimal base-stock level for each belief and simulates the inventory.
 
 <sub>In the figure: thirty periods of the inventory, the orders and the base-stock level.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Abdoulaye2210/Inventory-Control-Driven-by-Demand-Data"><img src="images/demand-data.png" width="400" alt="The derivative of the value function over the inventory and the belief, for one, two and three periods"></a>
+
+**[Inventory Control Driven by Demand Data: Optimality and Computation of Base Stocks](https://doi.org/10.2139/ssrn.3730630)**
+
+Alain Bensoussan, Suresh P. Sethi, Abdoulaye Thiam and Janos Turi. *SSRN Electronic Journal* (2020). First version of the article.
+
+Programs, figures and data: **[Inventory control driven by demand data](https://github.com/Abdoulaye2210/Inventory-Control-Driven-by-Demand-Data)**. The programs treat the Weibull demand, and a demand that is either low or high.
+
+<sub>In the figure: the derivative of the value function for one, two and three periods. It is zero up to the base stock, the black curve.</sub>
 
 </td>
 </tr>
 </table>
 
-Earlier working papers on the same subject, with the same coauthors:
-
-1. [Optimality of Base Stock Policy under Unknown Demand Distributions: New Results and a New Method](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3858415), SSRN 3858415, 2021.
-2. [Inventory Control Driven by Demand Data: Optimality and Computation of Base Stocks](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3730630), SSRN 3730630, 2020.
+A second working paper on the subject, with the same coauthors: [Optimality of Base Stock Policy under Unknown Demand Distributions: New Results and a New Method](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3858415), SSRN 3858415, 2021.
 
 ## Preprints on arXiv
 
@@ -155,20 +157,20 @@ Earlier working papers on the same subject, with the same coauthors:
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-<a href="https://github.com/Abdoulaye2210/Stochastic-DICE-Model"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/dice-dark.png"><img src="figures/dice.png" width="260" alt="Temperature above 1900 under two policies"></picture></a>
+<a href="https://github.com/Abdoulaye2210/Stochastic-DICE-Model"><img src="images/dice.png" width="400" alt="Temperature above 1900 under two policies"></a>
 
 **[DICE model with uncertain productivity](https://github.com/Abdoulaye2210/Stochastic-DICE-Model)**
 
 The climate-economy model of Nordhaus: optimal policy, social cost of carbon, simulation.
 
-<sub>In the figure: temperature above 1900 under two policies.</sub>
+<sub>In the figure: temperature above 1900 under the reference policy and the optimal policy, with fifty simulated paths of each.</sub>
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-<a href="https://github.com/Abdoulaye2210/Climate-Economics-Epstein-Zin"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/climate-dark.png"><img src="figures/climate.png" width="260" alt="Simulated temperature with and without abatement"></picture></a>
+<a href="https://github.com/Abdoulaye2210/Climate-Economics-Epstein-Zin"><img src="images/climate.png" width="400" alt="Simulated temperature with and without abatement"></a>
 
 **[Climate economics with Epstein-Zin utility](https://github.com/Abdoulaye2210/Climate-Economics-Epstein-Zin)**
 
@@ -177,9 +179,12 @@ A stochastic model with seven climate variables, written as a problem of reinfor
 <sub>In the figure: simulated temperature with and without abatement.</sub>
 
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr></tr>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/Abdoulaye2210/Double-Well-Optimal-Control"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/double-well-dark.png"><img src="figures/double-well.png" width="260" alt="The value function and the optimal path"></picture></a>
+<a href="https://github.com/Abdoulaye2210/Double-Well-Optimal-Control"><img src="images/double-well.png" width="400" alt="The value function and the optimal path"></a>
 
 **[Optimal control in a double well](https://github.com/Abdoulaye2210/Double-Well-Optimal-Control)**
 
@@ -188,23 +193,23 @@ The passage from one stable state to another with the least effort, computed by 
 <sub>In the figure: the value function and the optimal path.</sub>
 
 </td>
-</tr>
-<tr></tr>
-<tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-<a href="https://github.com/Abdoulaye2210/HJB-Upwind-Scheme"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/upwind-dark.png"><img src="figures/upwind.png" width="260" alt="The optimal control and the optimal paths"></picture></a>
+<a href="https://github.com/Abdoulaye2210/HJB-Upwind-Scheme"><img src="images/upwind.png" width="400" alt="The optimal paths and the paths without control"></a>
 
 **[Upwind scheme for the Hamilton-Jacobi-Bellman equation](https://github.com/Abdoulaye2210/HJB-Upwind-Scheme)**
 
 A monotone scheme in matrix form, with and without noise, tested against an exact solution.
 
-<sub>In the figure: the optimal control and the optimal paths.</sub>
+<sub>In the figure: the optimal paths, and the paths without control.</sub>
 
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr></tr>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/Abdoulaye2210/Oscillator-with-Dry-Friction-and-Walls"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/oscillator-dark.png"><img src="figures/oscillator.png" width="260" alt="Two motions, each the mirror image of the other"></picture></a>
+<a href="https://github.com/Abdoulaye2210/Oscillator-with-Dry-Friction-and-Walls"><img src="images/oscillator.png" width="400" alt="Two motions, each the mirror image of the other"></a>
 
 **[Oscillator with dry friction between two walls](https://github.com/Abdoulaye2210/Oscillator-with-Dry-Friction-and-Walls)**
 
@@ -213,45 +218,48 @@ Exact motion from one event to the next, loss of symmetry and grazing.
 <sub>In the figure: two motions, each the mirror image of the other.</sub>
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-<a href="https://github.com/Abdoulaye2210/Michelson-Equation-Periodic-Solutions"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/michelson-dark.png"><img src="figures/michelson.png" width="260" alt="Forty orbits of one branch, coloured by their period"></picture></a>
+<a href="https://github.com/Abdoulaye2210/Michelson-Equation-Periodic-Solutions"><img src="images/michelson.png" width="400" alt="Sixty orbits of one branch, coloured by their period"></a>
 
 **[Periodic solutions of the Michelson equation](https://github.com/Abdoulaye2210/Michelson-Equation-Periodic-Solutions)**
 
 Fourier series, Newton's method and continuation along a branch of solutions.
 
-<sub>In the figure: forty orbits of one branch, coloured by their period.</sub>
+<sub>In the figure: sixty orbits of one branch, coloured by their period.</sub>
 
 </td>
 </tr>
 <tr></tr>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-<a href="https://github.com/Abdoulaye2210/Lorenz-Equilibria-Radii-Polynomials"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/lorenz-equilibria-dark.png"><img src="figures/lorenz-equilibria.png" width="260" alt="The interval on which the three polynomials are negative"></picture></a>
+<a href="https://github.com/Abdoulaye2210/Lorenz-Equilibria-Radii-Polynomials"><img src="images/lorenz-equilibria.png" width="400" alt="The equilibria along the parameter r and the values at which they are proved"></a>
 
 **[Equilibria of the Lorenz equations](https://github.com/Abdoulaye2210/Lorenz-Equilibria-Radii-Polynomials)**
 
 Proofs with radii polynomials and interval arithmetic.
 
-<sub>In the figure: the interval on which the three polynomials are negative.</sub>
+<sub>In the figure: the equilibria along the parameter <i>r</i>, and the seven values of <i>r</i> at which they are proved.</sub>
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-<a href="https://github.com/Abdoulaye2210/FitzHugh-Nagumo-Radii-Polynomials"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/fitzhugh-nagumo-dark.png"><img src="figures/fitzhugh-nagumo.png" width="260" alt="The phase plane and the three equilibria"></picture></a>
+<a href="https://github.com/Abdoulaye2210/FitzHugh-Nagumo-Radii-Polynomials"><img src="images/fitzhugh-nagumo.png" width="400" alt="The phase plane and the three equilibria"></a>
 
 **[Equilibria of the FitzHugh-Nagumo equations](https://github.com/Abdoulaye2210/FitzHugh-Nagumo-Radii-Polynomials)**
 
 Proofs of the equilibria along a branch, with interval arithmetic.
 
-<sub>In the figure: the phase plane and the three equilibria.</sub>
+<sub>In the figure: the phase plane, two stable equilibria and the saddle between them.</sub>
 
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr></tr>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/Abdoulaye2210/Statistical-Learning-with-Python"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/decision-tree-dark.png"><img src="figures/decision-tree.png" width="260" alt="A decision tree on the Iris data"></picture></a>
+<a href="https://github.com/Abdoulaye2210/Statistical-Learning-with-Python"><img src="images/decision-tree.png" width="400" alt="A decision tree on the Iris data"></a>
 
 **[Statistical learning](https://github.com/Abdoulaye2210/Statistical-Learning-with-Python)**
 

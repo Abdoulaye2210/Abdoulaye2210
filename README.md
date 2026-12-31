@@ -9,13 +9,11 @@
 **Chair, Department of Mathematics**<br>
 Allen University, Columbia, South Carolina, USA
 
-I work on dynamical systems, ergodic theory, computer-assisted proofs and stochastic control. I prove the existence of periodic orbits in chaotic systems, and I compute Lyapunov exponents and invariant densities with proved error bounds. The programs and data of my recent papers are in this account, so that a reader can run the computer-assisted proofs again.
+I work on dynamical systems, ergodic theory, computer-assisted proofs, stochastic control and reinforcement learning. I prove the existence of periodic orbits in chaotic systems, and I compute Lyapunov exponents and invariant densities with proved error bounds. The programs and data of my recent papers are in this account, so that a reader can run the computer-assisted proofs again.
 
 I also write on the thermodynamic formalism, random matrix products, impact oscillators with friction, and inventory control with an unknown demand distribution.
 
-Ph.D. in Mathematics, The University of Texas at Dallas, 2021.
-
-[Allen University](https://allenuniversity.edu/mathematics-and-natural-sciences) · [ResearchGate](https://www.researchgate.net/profile/Abdoulaye_Thiam6) · [SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3200933) · [Mathematics Genealogy](https://mathgenealogy.org/id.php?id=274995)<br>
+[Allen University](https://allenuniversity.edu/mathematics-and-natural-sciences) · [Google Scholar](https://scholar.google.com/citations?user=dSdyXGMAAAAJ&hl=en) · [arXiv](https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=Thiam%2C+Abdoulaye&terms-0-field=author&terms-1-operator=NOT&terms-1-term=Hadji&terms-1-field=author&classification-mathematics=y&classification-physics_archives=all&classification-include_cross_list=include&date-filter_by=all_dates&abstracts=hide&size=50&order=-announced_date_first) · [ResearchGate](https://www.researchgate.net/profile/Abdoulaye_Thiam6) · [SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3200933) · [LinkedIn](https://www.linkedin.com/in/abdoulaye-thiam-ph-d-503761236/) · [Facebook](https://www.facebook.com/Laythiam) · [Mathematics Genealogy](https://mathgenealogy.org/id.php?id=274995)<br>
 [athiam@allenuniversity.edu](mailto:athiam@allenuniversity.edu)
 
 <br clear="right">
@@ -78,6 +76,11 @@ For an explicit model of the Lorenz attractor, the largest Lyapunov exponent is 
 
 Alain Bensoussan, Suresh P. Sethi, Abdoulaye Thiam and Janos Turi, [Optimality of Base-Stock Policy Under Unknown General Demand Distributions: New Methods, New Results, and Computations](https://doi.org/10.1177/10591478251345135), *Production and Operations Management* 34 (2025), no. 11, 3701–3722.
 
+Earlier working papers on the same subject, with the same coauthors:
+
+1. [Optimality of Base Stock Policy under Unknown Demand Distributions: New Results and a New Method](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3858415), SSRN 3858415, 2021.
+2. [Inventory Control Driven by Demand Data: Optimality and Computation of Base Stocks](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3730630), SSRN 3730630, 2020.
+
 ## Preprints on arXiv
 
 **Thermodynamic formalism for hyperbolic dynamical systems, a series in six parts (2026)**
@@ -98,6 +101,20 @@ Alain Bensoussan, Suresh P. Sethi, Abdoulaye Thiam and Janos Turi, [Optimality o
 | 1 | Quantitative Hölder Regularity, Concentration, and Spectral Applications for Lyapunov Exponents of Random GL(2, ℝ) Cocycles, with Extensions to GL(d, ℝ) | [2604.24057](https://arxiv.org/abs/2604.24057) |
 | 2 | Quantitative Analyticity for Lyapunov Exponents of Random Products of Matrices with Explicit Polydiscs and Cauchy Coefficient Bounds | [2604.25168](https://arxiv.org/abs/2604.25168) |
 | 3 | Mixed Global Dynamics of the Forced Vibro-Impact Oscillator with Coulomb Friction and its Symplectic Structure, KAM Tori, and Persistence | [2605.05605](https://arxiv.org/abs/2605.05605) |
+
+## Positions and education
+
+| Years | Position or degree | Institution |
+|:---|:---|:---|
+| since 2025 | Chair, Department of Mathematics | Allen University |
+| since 2023 | Assistant Professor of Mathematics | Allen University |
+| 2023 | Visiting Assistant Professor | North Park University, Chicago |
+| 2021 to 2023 | Postdoctoral Research Associate, Applied Mathematics | Illinois Institute of Technology, Chicago |
+| 2021 | Ph.D. in Mathematics | The University of Texas at Dallas |
+| 2015 | Master's degree in Applied Mathematics | Université Laval, Québec |
+| 2013 | Postgraduate degree in Mathematics | Abdus Salam International Centre for Theoretical Physics (ICTP), Trieste |
+
+**Award.** NASA MUREP MPLAN prize of $50,000 to Allen University, 2026, for the proposal *Dose-Rate Dependence in Space Radiation Cancer*, submitted with Philemon Kirui. Tyrell Carr is now co-principal investigator.
 
 ## Other programs in this account
 

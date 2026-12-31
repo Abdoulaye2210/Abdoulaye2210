@@ -13,7 +13,7 @@ I work on dynamical systems, ergodic theory, computer-assisted proofs, stochasti
 
 I also write on the thermodynamic formalism, random matrix products, impact oscillators with friction, and inventory control with an unknown demand distribution.
 
-[Allen University](https://allenuniversity.edu/mathematics-and-natural-sciences) · [Google Scholar](https://scholar.google.com/citations?user=dSdyXGMAAAAJ&hl=en) · [arXiv](https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=Thiam%2C+Abdoulaye&terms-0-field=author&terms-1-operator=NOT&terms-1-term=Hadji&terms-1-field=author&classification-mathematics=y&classification-physics_archives=all&classification-include_cross_list=include&date-filter_by=all_dates&abstracts=hide&size=50&order=-announced_date_first) · [ResearchGate](https://www.researchgate.net/profile/Abdoulaye_Thiam6) · [SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3200933) · [LinkedIn](https://www.linkedin.com/in/abdoulaye-thiam-ph-d-503761236/) · [Facebook](https://www.facebook.com/Laythiam) · [Mathematics Genealogy](https://mathgenealogy.org/id.php?id=274995)<br>
+[Allen University](https://allenuniversity.edu/mathematics-and-natural-sciences) · [ORCID](https://orcid.org/0009-0009-0731-0718) · [Google Scholar](https://scholar.google.com/citations?user=dSdyXGMAAAAJ&hl=en) · [arXiv](https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=Thiam%2C+Abdoulaye&terms-0-field=author&terms-1-operator=NOT&terms-1-term=Hadji&terms-1-field=author&classification-mathematics=y&classification-physics_archives=all&classification-include_cross_list=include&date-filter_by=all_dates&abstracts=hide&size=50&order=-announced_date_first) · [ResearchGate](https://www.researchgate.net/profile/Abdoulaye_Thiam6) · [SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3200933) · [LinkedIn](https://www.linkedin.com/in/abdoulaye-thiam-ph-d-503761236/) · [Facebook](https://www.facebook.com/Laythiam) · [Mathematics Genealogy](https://mathgenealogy.org/id.php?id=274995)<br>
 [athiam@allenuniversity.edu](mailto:athiam@allenuniversity.edu)
 
 <br clear="right">
@@ -111,10 +111,22 @@ Earlier working papers on the same subject, with the same coauthors:
 | 2023 | Visiting Assistant Professor | North Park University, Chicago |
 | 2021 to 2023 | Postdoctoral Research Associate, Applied Mathematics | Illinois Institute of Technology, Chicago |
 | 2021 | Ph.D. in Mathematics | The University of Texas at Dallas |
-| 2015 | Master's degree in Applied Mathematics | Université Laval, Québec |
-| 2013 | Postgraduate degree in Mathematics | Abdus Salam International Centre for Theoretical Physics (ICTP), Trieste |
+| 2016 | Master's degree in Applied Mathematics | Université Laval, Québec |
+| 2013 | Postgraduate Diploma in Mathematics | Abdus Salam International Centre for Theoretical Physics (ICTP), Trieste |
 
-**Award.** NASA MUREP MPLAN prize of $50,000 to Allen University, 2026, for the proposal *Dose-Rate Dependence in Space Radiation Cancer*, submitted with Philemon Kirui. Tyrell Carr is now co-principal investigator.
+**Theses.** *On Inventory Control Problems with Learning*, Ph.D. thesis, The University of Texas at Dallas, 2021 (advisors: Alain Bensoussan and Janos Turi). [*A Rigorous Numerical Method for the Proof of Galaktionov-Svirshchevskii's Conjecture*](https://core.ac.uk/works/115488778), master's thesis, Université Laval, 2016 (advisor: Jean-Philippe Lessard).
+
+## Grants and service
+
+| Years | Grant | Role |
+|:---|:---|:---|
+| 2026 | NASA MUREP MPLAN prize of $50,000 to Allen University for the proposal *Dose-Rate Dependence in Space Radiation Cancer* | Submitted with Philemon Kirui. Tyrell Carr is now co-principal investigator. |
+| 2024 to 2026 | Savannah River Nuclear Solutions Workforce Development Program (University Engagement), Allen University | Co-principal investigator |
+| 2024 to 2026 | Allen University STEM Improvement Project, Minority Serving Institution Internship Program, U.S. Department of Energy | Faculty contributor and co-investigator |
+
+**Reviewing.** *Journal of Medical Physics*, since 2023. Review committee of the International Conference on Artificial Intelligence, Computer, Data Sciences and Applications (ACDSA 2027).
+
+**Societies.** American Mathematical Society, Society for Industrial and Applied Mathematics, Mathematical Association of America, American Statistical Association, Institute for Operations Research and the Management Sciences.
 
 ## Other programs in this account
 

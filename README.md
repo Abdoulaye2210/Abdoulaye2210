@@ -54,7 +54,7 @@ Search and computer-assisted proofs for 730 periodic orbits of recurrent network
 
 The invariant density of an expanding Lorenz map has exactly as many integrable derivatives as the reciprocal of the exponent of the map at its discontinuity, fractions included. The density and the Lyapunov exponent have Taylor expansions in the parameter of every order below this number.
 
-Paper: *Sharp regularity of invariant densities and higher-order response for expanding Lorenz maps*, preprint, 2026.
+Paper: *Sharp regularity of invariant densities and higher-order response for expanding Lorenz maps*, preprint, 2026. [PDF on ResearchGate](https://www.researchgate.net/publication/420240823_Sharp_regularity_of_invariant_densities_and_higher-order_response_for_expanding_Lorenz_maps)
 
 <details><summary>Abstract</summary>
 

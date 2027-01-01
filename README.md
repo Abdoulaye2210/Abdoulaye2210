@@ -545,4 +545,4 @@ Regression, splines and decision trees programmed from their formulas.
 
 The programs are written in Python and C, some also in MATLAB or Maple. The proofs use ball arithmetic (Arb, through python-flint) and interval arithmetic (MPFR, mpmath and INTLAB).
 
-The graphs on this page are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+The programs, the data, the tables and the figures in this account are under the [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0). The README of each repository names the few files by other authors.

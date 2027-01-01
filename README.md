@@ -87,9 +87,17 @@ The basic statistics of the Lorenz attractor, such as its largest Lyapunov expon
 </tr>
 <tr></tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" align="center">
 
-<a href="https://github.com/Abdoulaye2210/Vibro-Impact-Systems-with-Coulomb-Friction"><img src="images/vibro-impact.png" width="400" alt="Orbits of the motions that never stop, a proved invariant curve and a chain of five islands"></a>
+<a href="https://github.com/Abdoulaye2210/Vibro-Impact-Systems-with-Coulomb-Friction"><img src="images/vibro-model.png" width="780" alt="A block between two walls with the driving force and the friction force, and the graph of the friction law"></a>
+
+<sub>The model: a particle on a rough floor between two walls, with the driving force (red) and the friction (blue), and the friction law.</sub>
+
+</td>
+</tr>
+<tr></tr>
+<tr>
+<td width="50%" valign="top">
 
 **[Vibro-impact systems with Coulomb friction](https://github.com/Abdoulaye2210/Vibro-Impact-Systems-with-Coulomb-Friction)**
 
@@ -103,7 +111,16 @@ A harmonically driven particle on a rough floor between two elastic walls has is
 
 </details>
 
+<a href="https://github.com/Abdoulaye2210/Vibro-Impact-Systems-with-Coulomb-Friction"><img src="images/vibro-impact.png" width="400" alt="Orbits of the motions that never stop, a proved invariant curve and a chain of five islands"></a>
+
 <sub>In the figure: the states of the motions once per period. The thick curve is proved to be invariant, so every motion that starts inside it never stops.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Abdoulaye2210/Vibro-Impact-Systems-with-Coulomb-Friction"><img src="images/vibro-forcing.png" width="400" alt="Position against time and trajectories in the plane for three amplitudes of the force"></a>
+
+<sub>In the figure: motions under a larger force, position against time and in the plane of position and velocity. At F = 6 and F = 12 they are periodic. At F = 50 (red) the computed motion is aperiodic.</sub>
 
 </td>
 </tr>

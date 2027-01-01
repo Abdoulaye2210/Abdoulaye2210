@@ -263,7 +263,7 @@ A click on *Abstract* opens the full abstract, here and in the sections below.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Abdoulaye2210/Base-Stock-Policy-with-Unknown-Demand"><img src="images/base-stock.png" width="400" alt="Thirty periods of an inventory, with the orders and the base-stock level"></a>
+<a href="https://github.com/Abdoulaye2210/Base-Stock-Policy-with-Unknown-Demand"><img src="images/base-stock.png" width="400" alt="The belief about the mean demand during fifty periods, with the base-stock level"></a>
 
 **[Optimality of Base-Stock Policy Under Unknown General Demand Distributions: New Methods, New Results, and Computations](https://doi.org/10.1177/10591478251345135)**
 
@@ -277,7 +277,7 @@ This article advances the literature on the optimality of the base-stock policy 
 
 Programs, figures and data: **[Base-stock policy with an unknown demand](https://github.com/Abdoulaye2210/Base-Stock-Policy-with-Unknown-Demand)**. The shop learns the distribution of the demand with Bayes' rule. The program computes the optimal base-stock level for each belief and simulates the inventory.
 
-<sub>In the figure: thirty periods of the inventory, the orders and the base-stock level.</sub>
+<sub>In the figure: the belief about the mean demand during fifty periods, one curve for each period, and the base-stock level (red).</sub>
 
 </td>
 <td width="50%" valign="top">

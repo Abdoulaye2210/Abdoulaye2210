@@ -54,6 +54,14 @@ Search and computer-assisted proofs for 730 periodic orbits of recurrent network
 
 The invariant density of an expanding Lorenz map has exactly as many integrable derivatives as the reciprocal of the exponent of the map at its discontinuity, fractions included. The density and the Lyapunov exponent have Taylor expansions in the parameter of every order below this number.
 
+Paper: *Sharp regularity of invariant densities and higher-order response for expanding Lorenz maps*, preprint, 2026.
+
+<details><summary>Abstract</summary>
+
+We determine how smooth the invariant density of an expanding Lorenz map is, and how smoothly it depends on the map. Near its discontinuity the map behaves like a power with exponent less than one, as the quotient maps of geometric Lorenz flows do, so its derivative blows up. The weight of the transfer operator vanishes there, so the ends of the branches create weak singularities of the density and no jumps. We prove that the density has exactly as many integrable derivatives as the reciprocal of the exponent, fractions included, and find its sharp Hölder and Besov regularity. The obstruction is a family of one-sided singularities carried along the orbits of the endpoints, with explicit, exponentially decaying amplitudes. As an integrable function, the density is differentiable in the parameter under every smooth perturbation of a mixing map in this class, even when the images of the endpoints move or the exponent changes, and we give a formula for its derivative. For maps of bounded derivative, moving these images destroys differentiability in general. The density has Taylor expansions in the parameter of every order below the reciprocal, which is also the exponent of the remainder, up to a logarithm. This is optimal when an endpoint orbit moves and the reciprocal is not an integer, and the logarithm cannot be omitted in general. The Lyapunov exponent and averages of bounded observables have expansions of the same order, and the variance in the central limit theorem is differentiable. We test the theorems on the explicit map of the companion paper, which reproduces the quotient map of the Lorenz equations and whose Lyapunov exponent and other statistics are enclosed there with proved error bounds. For this map the expansion has order four. The predicted dependence of the largest Lyapunov exponent on the Rayleigh number, to first and second order, agrees with long simulations.
+
+</details>
+
 <sub>In the figure: the map fitted to the Lorenz equations, its invariant density, and the histogram of the flow.</sub>
 
 </td>
@@ -64,6 +72,14 @@ The invariant density of an expanding Lorenz map has exactly as many integrable 
 **[Certified statistics for a model of the Lorenz attractor](https://github.com/Abdoulaye2210/Lorenz-Attractor-Certified-Statistics)**
 
 For an explicit model of the Lorenz attractor, the largest Lyapunov exponent is proved to lie in [0.90563248, 0.90563263]. The paper also proves exponential mixing and a central limit theorem.
+
+Paper: *Certified Lyapunov exponent, mixing, and central limit theorem for a model of the Lorenz attractor*, preprint, 2026. [PDF on ResearchGate](https://www.researchgate.net/publication/420168792_Certified_Lyapunov_exponent_mixing_and_central_limit_theorem_for_a_model_of_the_Lorenz_attractor)
+
+<details><summary>Abstract</summary>
+
+The basic statistics of the Lorenz attractor, such as its largest Lyapunov exponent, are known from simulations and from periodic orbits but, as far as we know, not with proved error bounds. We prove such bounds for an explicit one-dimensional map that reproduces the quotient map of the Lorenz equations at the classical parameters. We show that its absolutely continuous invariant measure is unique and exponentially mixing, and we enclose the Lyapunov exponent of the suspension flow over this map, the mean return time and the mean of the third coordinate to about seven digits. We also prove a central limit theorem with a certified covariance matrix. It shows that the exponent over a long time and the mean of the third coordinate are almost perfectly anticorrelated, a fact that we have not found in the literature. All values, including those at four other Rayleigh numbers, agree with new simulations of the Lorenz flow. Our method combines Lasota–Yorke inequalities for iterates of the map with a coarse Ulam discretisation, which certifies the speed of mixing, and a fine piecewise linear density, whose error is controlled by the norm and the variation of its residual. We prove that it succeeds for every uniformly expanding and mixing Lorenz-like map of the class considered, and that its error decreases almost quadratically with the number of cells. Finally we prove that every odd map of the same form in an explicit neighbourhood is exponentially mixing, and we bound the change of its statistics. These bounds reduce an enclosure of the Lyapunov exponent of the Lorenz attractor to the smoothness of its quotient map and to a finite list of inequalities, which hold in our computations but which we do not prove. The companion paper determines the exact regularity of the invariant densities and their dependence on parameters, and tests its theorems on the map constructed here.
+
+</details>
 
 <sub>In the figure: simulated values of the exponent, and the certified normal law.</sub>
 
@@ -78,6 +94,8 @@ For an explicit model of the Lorenz attractor, the largest Lyapunov exponent is 
 **[Vibro-impact systems with Coulomb friction](https://github.com/Abdoulaye2210/Vibro-Impact-Systems-with-Coulomb-Friction)**
 
 A particle on a rough floor is driven by a periodic force and hits two walls. Friction takes energy from every motion, yet the motions that never stop form islands of invariant curves, as in a conservative system. The paper proves this. It also proves chaos among the motions that stop and among those that never stop.
+
+Paper: *Global and Mixed Dynamics of Vibro-Impact Systems with Coulomb Friction Through Conservative Structures, KAM Theory, and Dissipative Mechanisms*, preprint, 2026. [PDF on ResearchGate](https://www.researchgate.net/publication/420168179_Global_and_Mixed_Dynamics_of_Vibro-Impact_Systems_with_Coulomb_Friction_Through_Conservative_Structures_KAM_Theory_and_Dissipative_Mechanisms)
 
 <details><summary>Abstract</summary>
 

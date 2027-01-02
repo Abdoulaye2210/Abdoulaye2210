@@ -128,7 +128,7 @@ A harmonically driven particle on a rough floor between two elastic walls has is
 
 ## Thermodynamic formalism of hyperbolic systems, a series in six parts
 
-The six papers treat Gibbs measures, the pressure, Markov partitions, SRB measures, limit theorems and multifractal analysis, with constants in closed form. Every repository has the programs, the data and the figures of the examples, and a program that compares the computed numbers with the numbers printed in the paper.
+The six papers treat Gibbs measures, the pressure, Markov partitions, SRB measures, limit theorems and multifractal analysis, with constants in closed form. These are the versions of January 2027. Every repository has the paper as a PDF file, its figures and tables, the programs, the data, and a program that compares the computed numbers with the numbers printed in the paper.
 
 <table>
 <tr>
@@ -140,11 +140,18 @@ The six papers treat Gibbs measures, the pressure, Markov partitions, SRB measur
 
 Five descriptions of the Gibbs measure of a Hölder potential are proved to be equivalent, with all constants in closed form. The programs compute pressures, eigenvalues of transfer operators and rate functions, and bound the pressure from both sides.
 
-Paper: *Equivalent Characterizations, Limit Theorems, and Sharp Stability Estimates for Gibbs Measures on Subshifts of Finite Type with Explicit Constants*, preprint, 2026. First version: [arXiv:2604.17528](https://arxiv.org/abs/2604.17528)
+Paper: *Equivalent Characterizations, Limit Theorems, and Sharp Stability Estimates for Gibbs Measures on Subshifts of Finite Type with Explicit Constants*, preprint, January 2027. [PDF, 149 pages](https://github.com/Abdoulaye2210/Gibbs-Measures-Explicit-Constants/blob/main/paper/Thiam_2027_Part_I_Gibbs_Measures_on_Subshifts_of_Finite_Type.pdf) · [ResearchGate](https://www.researchgate.net/publication/404203733) · [arXiv:2604.17528](https://arxiv.org/abs/2604.17528)
 
-<details><summary>Abstract</summary>
+<details><summary>Abstract and details</summary>
 
 We prove that the classical characterizations of the Gibbs measure of a Hölder potential on a topologically mixing subshift of finite type are equivalent, with constants which are closed formulas in the data: the Jacobian condition, the Gibbs property, the eigendata of the Ruelle transfer operator, equality in the variational principle, and the common zero of the large deviations rate functions. A Birkhoff cone contraction gives the spectral gap of the transfer operator and, with constants of the same kind, the analyticity of the pressure, linear response, the Bernoulli property, central and local limit theorems with a Berry-Esseen bound, and a large deviations principle. These constants are far from sharp, and we also determine exact orders. The second derivative of the pressure in a locally constant direction is bounded by measures of cylinders alone, with the exact second-order term; for potentials of finitely many coordinates we find all eigenvalues of the asymptotic variance on the functions of s coordinates. On bounded sets of Hölder potentials the modulus of continuity of the Gibbs measure in the uniform norm is at most of the order ε(log(1/ε))^(1/2), and this order is exact on the full shift on two symbols. The averages of an invariant measure differ from those of the Gibbs measure by at most a computable constant times the square root of its free energy defect. Two finite matrices enclose the pressure with an error of the best possible order and give the periodic orbit sums with an explicit exponential error. This is Part I of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems.
+
+**Key words and phrases:** Gibbs measures, transfer operator, spectral gap, subshifts of finite type, Ruelle-Perron-Frobenius theorem, g-measures<br>
+**Subjects:** Dynamical Systems (math.DS); Mathematical Physics (math-ph); Probability (math.PR)<br>
+**MSC classes:** Primary 37D35; Secondary 37B10, 37A25, 82B05, 28D20<br>
+**Comments:** 149 pages, 17 figures, 7 tables. Part I of a six-part series<br>
+**Cite as:** arXiv:2604.17528 [math.DS], https://doi.org/10.48550/arXiv.2604.17528<br>
+**License:** CC BY 4.0
 
 </details>
 
@@ -159,11 +166,18 @@ We prove that the classical characterizations of the Gibbs measure of a Hölder 
 
 The pressure is a convex function of the potential. The paper treats its variational principles, the equilibrium states, and the phase transitions, which are the points where the pressure is not differentiable.
 
-Paper: *The Convex-Analytic Structure of Topological Pressure, Variational Principles, Equilibrium States, and Phase Transitions in the Thermodynamic Formalism of Dynamical Systems*, preprint, 2026. First version: [arXiv:2604.17531](https://arxiv.org/abs/2604.17531)
+Paper: *The Convex-Analytic Structure of Topological Pressure, Variational Principles, Equilibrium States, and Phase Transitions in the Thermodynamic Formalism of Dynamical Systems*, preprint, January 2027. [PDF, 107 pages](https://github.com/Abdoulaye2210/Topological-Pressure-and-Phase-Transitions/blob/main/paper/Thiam_2027_Part_II_Topological_Pressure_Equilibrium_States_and_Phase_Transitions.pdf) · [ResearchGate](https://www.researchgate.net/publication/404203458) · [arXiv:2604.17531](https://arxiv.org/abs/2604.17531)
 
-<details><summary>Abstract</summary>
+<details><summary>Abstract and details</summary>
 
 We study the pressure of a continuous map of a compact metric space with finite topological entropy as a convex function of the potential. By the variational principle it is the Legendre-Fenchel transform of the negative entropy. From this identity we derive the classical theory: the conjugate of the pressure is the negative of the upper semicontinuous envelope of the entropy, the tangent functionals are invariant measures which include the equilibrium states, and first-order phase transitions are the points of non-differentiability. We then make the theory quantitative. If the entropy map is upper semicontinuous, the distance in the uniform norm from a potential to the potentials with prescribed ergodic equilibrium states is one half of the largest free energy defect of these measures. For Hölder potentials on mixing subshifts of finite type the remainder of the linear approximation of the pressure is a relative entropy, which we bound for perturbations of every size, and the second derivative of the pressure, the asymptotic variance, is bounded below by a power of the distance to the functions cohomologous to constants, with the best exponent for every potential. Hence potentials with close equilibrium states are almost cohomologous modulo constants. For countable Markov shifts we compute the conjugate of the Gurevich pressure and show that one of its tangent functionals is a measure exactly when the potential is positive recurrent. We also prove a universal variational principle for convex, monotone functionals which commute with adding constants and are invariant under adding coboundaries; it contains the classical, subadditive and relative ones. The results are applied to the estimation of a potential from one orbit and to risk-sensitive control. The constants are closed formulas, uniform on bounded sets of potentials, but far from sharp. This is Part II of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems.
+
+**Key words and phrases:** topological pressure, Legendre-Fenchel duality, equilibrium states, variational principle, phase transitions, strict convexity, countable Markov shifts<br>
+**Subjects:** Dynamical Systems (math.DS); Functional Analysis (math.FA); Mathematical Physics (math-ph)<br>
+**MSC classes:** 37D35, 82B05, 52A41, 37A35, 46A22<br>
+**Comments:** 107 pages, 14 figures, 3 tables. Part II of a six-part series<br>
+**Cite as:** arXiv:2604.17531 [math.DS], https://doi.org/10.48550/arXiv.2604.17531<br>
+**License:** CC BY 4.0
 
 </details>
 
@@ -181,11 +195,18 @@ We study the pressure of a continuous map of a compact metric space with finite 
 
 Stable manifolds, shadowing and Markov partitions with explicit constants. A test in interval arithmetic proves that a Hénon map is hyperbolic on the set of its bounded orbits.
 
-Paper: *From Uniform Hyperbolicity to Symbolic Dynamics through Shadowing, Markov Partitions, and the Coding of Axiom A Diffeomorphisms with Explicit Constants*, preprint, 2026. First version: [arXiv:2604.17608](https://arxiv.org/abs/2604.17608)
+Paper: *From Uniform Hyperbolicity to Symbolic Dynamics through Shadowing, Markov Partitions, and the Coding of Axiom A Diffeomorphisms with Explicit Constants*, preprint, January 2027. [PDF, 105 pages](https://github.com/Abdoulaye2210/Shadowing-and-Markov-Partitions/blob/main/paper/Thiam_2027_Part_III_Shadowing_Markov_Partitions_and_Coding_of_Axiom_A_Diffeomorphisms.pdf) · [ResearchGate](https://www.researchgate.net/publication/404203303) · [arXiv:2604.17608](https://arxiv.org/abs/2604.17608)
 
-<details><summary>Abstract</summary>
+<details><summary>Abstract and details</summary>
 
 We present the geometric theory of uniformly hyperbolic sets on which the thermodynamic formalism of Axiom A diffeomorphisms rests, with complete proofs and with constants which are closed formulas in the data of the hyperbolic set. All nonlinear results come from one estimate for the diffeomorphism in exponential charts along a pseudo-orbit. It gives the local stable and unstable manifolds as Lipschitz graphs, the Shadowing Lemma with a linear relation between the size of the jumps and the shadowing distance, expansiveness, the closing lemma, a Hölder continuous bracket, and an exponential estimate for orbits which stay close for a finite time. For Axiom A diffeomorphisms we prove the Spectral Decomposition Theorem, the specification property, the existence of Markov partitions of arbitrarily small diameter, and the properties of the coding by a subshift of finite type. To this classical theory we add the following results. The hyperbolic splitting has an explicit modulus of continuity, and with it all the thresholds of the theory become closed formulas. The number of rectangles of a Markov partition is at most a constant multiple of a covering number of the basic set, and the number of preimages under the coding map is bounded; the constants depend only on the rate of hyperbolicity, the Lipschitz constant of the diffeomorphism and the dimension of the manifold. Hyperbolicity can be verified on a finite covering by a test which yields the hyperbolicity constants, and which succeeds for every hyperbolic set if the covering is fine enough. With interval arithmetic this test gives the constants of a horseshoe of the Hénon map for parameters which are not covered by the known analytic criteria. The constants are uniform but far from sharp; in one example the closed formula for the constant of expansiveness is 10^(-23), a direct estimate gives 10^(-3), and the true value is larger than 1. This is Part III of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems.
+
+**Key words and phrases:** Axiom A diffeomorphisms, hyperbolic sets, stable manifold theorem, Markov partitions, shadowing, symbolic dynamics, explicit constants, Hénon map<br>
+**Subjects:** Dynamical Systems (math.DS); Geometric Topology (math.GT); Mathematical Physics (math-ph)<br>
+**MSC classes:** Primary 37D20; Secondary 37B10, 37C15, 37D05, 37D35, 37M21, 65G30<br>
+**Comments:** 105 pages, 16 figures, 3 tables. Part III of a six-part series<br>
+**Cite as:** arXiv:2604.17608 [math.DS], https://doi.org/10.48550/arXiv.2604.17608<br>
+**License:** CC BY 4.0
 
 </details>
 
@@ -200,11 +221,18 @@ We present the geometric theory of uniformly hyperbolic sets on which the thermo
 
 The Sinai-Ruelle-Bowen measure describes the time averages of almost every orbit near an attractor. The paper gives the spectral gap, the entropy formula, the volume lemmas, and the best exponents in the stability of averages.
 
-Paper: *Transfer Operators with Spectral Gap, SRB Measures, the Pesin Formula, Volume Lemmas, and Sharp Stability Estimates for Axiom A Diffeomorphisms*, preprint, 2026. First version: [arXiv:2604.18929](https://arxiv.org/abs/2604.18929)
+Paper: *Transfer Operators with Spectral Gap, SRB Measures, the Pesin Formula, Volume Lemmas, and Sharp Stability Estimates for Axiom A Diffeomorphisms*, preprint, January 2027. [PDF, 120 pages](https://github.com/Abdoulaye2210/SRB-Measures-and-Transfer-Operators/blob/main/paper/Thiam_2027_Part_IV_Transfer_Operators_and_SRB_Measures_for_Axiom_A_Diffeomorphisms.pdf) · [ResearchGate](https://www.researchgate.net/publication/404203456) · [arXiv:2604.18929](https://arxiv.org/abs/2604.18929)
 
-<details><summary>Abstract</summary>
+<details><summary>Abstract and details</summary>
 
 This Part carries the thermodynamic formalism of subshifts of finite type of Part I over to basic sets of diffeomorphisms, by means of the Markov coding of Part III. The main theorems of the classical theory are proved with closed formulas for their constants: the stability of hyperbolic sets, the spectral gap of the transfer operator of a Hölder potential, the equivalence of three characterizations of its Gibbs measure, the volume lemmas of Bowen and Ruelle for diffeomorphisms of class C^(1+β), the characterization of attractors, and the entropy formula for Sinai-Ruelle-Bowen measures. These constants are uniform, but far from sharp. The new results concern optimal exponents and better constants. If a Hölder potential φ is known up to an error ε in the uniform norm, the largest possible error of the average of a Hölder function G with respect to its equilibrium state is given by an exact formula. It is asymptotic to 2σ_φ(G)ε^(1/2), where σ_φ²(G) is the asymptotic variance. If the diffeomorphism is perturbed, and the perturbation has the size ε in the C¹ distance, the averages of functions with Hölder exponent α change by at most a constant times ε^α(log(1/ε))^(1/2), and the exponent α is the best possible. For attractors this compares the time averages of a system with those of an approximate model. We compute the derivative of the pressure along a family of diffeomorphisms. We prove the Gibbs property on Bowen balls with constants which depend on the regularity of the potential and on the gaps in the specification property, but not on a Markov partition, and we bound the rate of equidistribution of weighted periodic orbits. This is Part IV of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems.
+
+**Key words and phrases:** SRB measures, transfer operators, stability of hyperbolic sets, Gibbs measures, volume lemma, spectral gap<br>
+**Subjects:** Dynamical Systems (math.DS); Mathematical Physics (math-ph); Probability (math.PR)<br>
+**MSC classes:** 37D20, 37A25, 37C20, 37C40, 37D35<br>
+**Comments:** 120 pages, 13 figures, 4 tables. Part IV of a six-part series<br>
+**Cite as:** arXiv:2604.18929 [math.DS], https://doi.org/10.48550/arXiv.2604.18929<br>
+**License:** CC BY 4.0
 
 </details>
 
@@ -222,11 +250,18 @@ This Part carries the thermodynamic formalism of subshifts of finite type of Par
 
 Exponential mixing, the central limit theorem, the Berry-Esseen bound, large deviations and concentration inequalities. For one map of the torus all probabilities are known exactly, and the theorems are compared with them up to n = 6400.
 
-Paper: *Statistical Limit Theorems for Axiom A Diffeomorphisms, from Exponential Mixing to the Central Limit Theorem, Large Deviations, and Concentration Inequalities*, preprint, 2026. First version: [arXiv:2604.18930](https://arxiv.org/abs/2604.18930)
+Paper: *Statistical Limit Theorems for Axiom A Diffeomorphisms, from Exponential Mixing to the Central Limit Theorem, Large Deviations, and Concentration Inequalities*, preprint, January 2027. [PDF, 85 pages](https://github.com/Abdoulaye2210/Limit-Theorems-for-Axiom-A-Diffeomorphisms/blob/main/paper/Thiam_2027_Part_V_Statistical_Limit_Theorems_for_Axiom_A_Diffeomorphisms.pdf) · [ResearchGate](https://www.researchgate.net/publication/404059363) · [arXiv:2604.18930](https://arxiv.org/abs/2604.18930)
 
-<details><summary>Abstract</summary>
+<details><summary>Abstract and details</summary>
 
 We prove limit theorems for Birkhoff sums of Hölder functions with respect to equilibrium states of Hölder potentials on mixing basic sets of Axiom A diffeomorphisms and, on attractors, to the Riemannian volume. The classical theorems follow from the spectral gap of Part I and the Markov coding of Part III, with closed formulas for the constants: exponential decay of multiple correlations, ψ-mixing of Markov partitions, the central limit theorem with the Berry-Esseen bound and its local form, the almost sure invariance principle with any error exponent above one quarter, and large and moderate deviations for Birkhoff averages and empirical measures. We add the following results. Multiple correlations are bounded by a sum over the gaps between consecutive times, so that one short gap does not spoil the estimate. Birkhoff sums satisfy an inequality of Bernstein type with the asymptotic variance in the leading term, and every separately Hölder continuous function of an orbit segment satisfies one of Gaussian type; the constants are explicit, and the second inequality controls the Kantorovich distance of empirical measures to the equilibrium state. Large deviations have exact asymptotics of Bahadur-Rao type. If the initial point has an absolutely continuous distribution on the basin of an attractor, the central limit theorem, its functional form and the law of the iterated logarithm hold; the proof uses the Volume Lemma, not the absolute continuity of the stable foliation. The asymptotic variance and the rate function depend Hölder continuously on the diffeomorphism, up to a logarithmic factor for the variance. For the visits of an automorphism of the torus to a rectangle of a Markov partition all quantities are computed exactly; the closed formulas are far from sharp. This is Part V of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems.
+
+**Key words and phrases:** Axiom A diffeomorphisms, exponential mixing, central limit theorem, almost sure invariance principle, large deviations, concentration inequalities<br>
+**Subjects:** Dynamical Systems (math.DS); Mathematical Physics (math-ph); Probability (math.PR)<br>
+**MSC classes:** Primary 37D35; Secondary 37A25, 37D20, 60E15, 60F05, 60F10, 60F17<br>
+**Comments:** 85 pages, 10 figures, 3 tables. Part V of a six-part series<br>
+**Cite as:** arXiv:2604.18930 [math.DS], https://doi.org/10.48550/arXiv.2604.18930<br>
+**License:** CC BY 4.0
 
 </details>
 
@@ -241,11 +276,18 @@ We prove limit theorems for Birkhoff sums of Hölder functions with respect to e
 
 The theorem of Livšic, dimension and multifractal spectra, conditional measures, and the fluctuation theorem of Gallavotti and Cohen. The dimension of a Cantor set with nonlinear expansion is enclosed to 25 decimal places in interval arithmetic.
 
-Paper: *Livšic Rigidity, Dimension and Multifractal Analysis, Conditional Measures, and Fluctuation Theorems with the Gallavotti-Cohen Symmetry for Axiom A Diffeomorphisms*, preprint, 2026. First version: [arXiv:2604.18931](https://arxiv.org/abs/2604.18931)
+Paper: *Livšic Rigidity, Dimension and Multifractal Analysis, Conditional Measures, and Fluctuation Theorems with the Gallavotti-Cohen Symmetry for Axiom A Diffeomorphisms*, preprint, January 2027. [PDF, 119 pages](https://github.com/Abdoulaye2210/Multifractal-Analysis-and-Fluctuation-Theorems/blob/main/paper/Thiam_2027_Part_VI_Livsic_Rigidity_Multifractal_Analysis_and_Fluctuation_Theorems.pdf) · [ResearchGate](https://www.researchgate.net/publication/404203449) · [arXiv:2604.18931](https://arxiv.org/abs/2604.18931)
 
-<details><summary>Abstract</summary>
+<details><summary>Abstract and details</summary>
 
 This last Part of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems treats the cohomological equation, the dimension theory along the unstable direction, the conditional measures of the Sinai-Ruelle-Bowen measure, and the fluctuations of the contraction of volume. The theorem of Livšic is proved with an explicit Hölder constant, and also in a finite form: a Hölder function whose sums over the periodic orbits of bounded period are small is close to a coboundary, with a closed formula for the error. Bowen's theorem on the Anosov diffeomorphisms which preserve a smooth measure follows. For basic sets with one-dimensional unstable direction the unstable slices of a Markov partition are regular sets, whose dimension is the root of Bowen's equation. The conditional measures of an equilibrium state on these slices have dimension equal to its entropy divided by its unstable Lyapunov exponent, and this ratio is one exactly when Pesin's entropy formula holds. The dimensions of the level sets of Birkhoff averages, of Lyapunov exponents and of pointwise dimensions are Legendre transforms of pressure functions, also at the ends of the spectra. In every unstable dimension the conditional measures of the Sinai-Ruelle-Bowen measure of an attractor are absolutely continuous, and we determine their densities, with bounds which depend only on the data of hyperbolicity. The proof uses leaf measures and estimates in charts, without the differentiability of the unstable manifolds and without any regularity of the stable holonomy. For transitive Anosov diffeomorphisms we prove the fluctuation theorem of Gallavotti and Cohen and an inequality of the same form for every finite time. If the attractor is not the whole manifold, a time reversal relates the volume near the attractor to the volume near its mirror image. A horseshoe with nonlinear expansion illustrates the results; the root of its Bowen equation is enclosed to 25 decimal places in interval arithmetic. The constants are closed formulas in the data of the basic set and of a Markov partition. They are uniform, but far from sharp.
+
+**Key words and phrases:** SRB measures, multifractal analysis, Livšic theorem, fluctuation theorems, Axiom A diffeomorphisms, dimension spectrum<br>
+**Subjects:** Dynamical Systems (math.DS); Mathematical Physics (math-ph); Probability (math.PR)<br>
+**MSC classes:** 37D35, 37D20, 37C40, 37C45, 37A25<br>
+**Comments:** 119 pages, 13 figures, 4 tables. Part VI of a six-part series<br>
+**Cite as:** arXiv:2604.18931 [math.DS], https://doi.org/10.48550/arXiv.2604.18931<br>
+**License:** CC BY 4.0
 
 </details>
 
@@ -321,19 +363,6 @@ Two other working papers on the subject, with the same coauthors:
    </details>
 
 ## Preprints on arXiv
-
-**Thermodynamic formalism for hyperbolic dynamical systems, a series in six parts (2026), first versions**
-
-| Part | Title | arXiv |
-|:---:|:---|:---:|
-| I | Gibbs Measures on Subshifts of Finite Type: Five Equivalent Characterizations with Explicit Constants | [2604.17528](https://arxiv.org/abs/2604.17528) |
-| II | The Convex-Analytic Structure of Thermodynamic Equilibrium: Pressure, Subdifferentials, and Phase Transitions | [2604.17531](https://arxiv.org/abs/2604.17531) |
-| III | Uniform Hyperbolicity and Symbolic Dynamics: Markov Partitions, Shadowing, and the Coding of Axiom A Diffeomorphisms | [2604.17608](https://arxiv.org/abs/2604.17608) |
-| IV | Transfer Operators and SRB Measures for Axiom A Diffeomorphisms: Spectral Gap, Structural Stability, and the Gibbs Equivalence Theorem | [2604.18929](https://arxiv.org/abs/2604.18929) |
-| V | Statistical Limit Theorems for Axiom A Diffeomorphisms: Exponential Mixing, Central Limit Theorem, and Large Deviations | [2604.18930](https://arxiv.org/abs/2604.18930) |
-| VI | Multifractal Analysis, Livšic Rigidity, and Fluctuation Theorems for Axiom A Diffeomorphisms: The Pesin Formula and the Gallavotti-Cohen Symmetry | [2604.18931](https://arxiv.org/abs/2604.18931) |
-
-The new versions have new titles. They are in the section [Thermodynamic formalism of hyperbolic systems, a series in six parts](#thermodynamic-formalism-of-hyperbolic-systems-a-series-in-six-parts), with their abstracts, programs and data.
 
 **Random matrix products and impact oscillators (2026)**
 

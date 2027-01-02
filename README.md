@@ -166,7 +166,7 @@ We prove that the classical characterizations of the Gibbs measure of a Hölder 
 
 The pressure is a convex function of the potential. The paper treats its variational principles, the equilibrium states, and the phase transitions, which are the points where the pressure is not differentiable.
 
-Paper: *The Convex-Analytic Structure of Topological Pressure, Variational Principles, Equilibrium States, and Phase Transitions in the Thermodynamic Formalism of Dynamical Systems*, preprint, January 2027. [PDF, 107 pages](https://github.com/Abdoulaye2210/Topological-Pressure-and-Phase-Transitions/blob/main/paper/Thiam_2027_Part_II_Topological_Pressure_Equilibrium_States_and_Phase_Transitions.pdf) · [ResearchGate](https://www.researchgate.net/publication/404203458) · [arXiv:2604.17531](https://arxiv.org/abs/2604.17531)
+Paper: *The Convex-Analytic Structure of Topological Pressure, Variational Principles, Equilibrium States, and Phase Transitions in the Thermodynamic Formalism of Dynamical Systems*, preprint, January 2027. [PDF, 106 pages](https://github.com/Abdoulaye2210/Topological-Pressure-and-Phase-Transitions/blob/main/paper/Thiam_2027_Part_II_Topological_Pressure_Equilibrium_States_and_Phase_Transitions.pdf) · [ResearchGate](https://www.researchgate.net/publication/404203458) · [arXiv:2604.17531](https://arxiv.org/abs/2604.17531)
 
 <details><summary>Abstract and details</summary>
 
@@ -175,7 +175,7 @@ We study the pressure of a continuous map of a compact metric space with finite 
 **Key words and phrases:** topological pressure, Legendre-Fenchel duality, equilibrium states, variational principle, phase transitions, strict convexity, countable Markov shifts<br>
 **Subjects:** Dynamical Systems (math.DS); Functional Analysis (math.FA); Mathematical Physics (math-ph)<br>
 **MSC classes:** 37D35, 82B05, 52A41, 37A35, 46A22<br>
-**Comments:** 107 pages, 14 figures, 3 tables. Part II of a six-part series<br>
+**Comments:** 106 pages, 14 figures, 3 tables. Part II of a six-part series<br>
 **Cite as:** arXiv:2604.17531 [math.DS], https://doi.org/10.48550/arXiv.2604.17531<br>
 **License:** CC BY 4.0
 

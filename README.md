@@ -444,11 +444,11 @@ Paper 3 is the first, shorter version of [*Global and Mixed Dynamics of Vibro-Im
 
 ## Grants and service
 
-| Years | Grant | Role |
-|:---|:---|:---|
-| 2026 | NASA MUREP MPLAN prize of $50,000 to Allen University for the proposal *Dose-Rate Dependence in Space Radiation Cancer* | Submitted with Philemon Kirui. Tyrell Carr is now co-principal investigator. |
-| 2024 to 2026 | Savannah River Nuclear Solutions Workforce Development Program (University Engagement), Allen University | Co-principal investigator |
-| 2024 to 2026 | Allen University STEM Improvement Project, Minority Serving Institution Internship Program, U.S. Department of Energy | Faculty contributor and co-investigator |
+| Years | Grant | Amount | Role |
+|:---|:---|---:|:---|
+| 2026 | NASA MUREP MPLAN prize to Allen University for the proposal *Dose-Rate Dependence in Space Radiation Cancer* | $50,000 | Submitted with Philemon Kirui. Tyrell Carr is now co-principal investigator. |
+| 2024 to 2026 | Savannah River Nuclear Solutions Workforce Development Program (University Engagement), Allen University | $2,180,686 | Co-principal investigator |
+| 2024 to 2026 | Allen University STEM Improvement Project, Minority Serving Institution Internship Program, U.S. Department of Energy | $858,169.66 | Faculty contributor and co-investigator |
 
 **Reviewing.** *Journal of Medical Physics*, since 2023. Review committee of the International Conference on Artificial Intelligence, Computer, Data Sciences and Applications (ACDSA 2027).
 

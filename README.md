@@ -436,8 +436,8 @@ Paper 3 is the first, shorter version of [*Global and Mixed Dynamics of Vibro-Im
 |:---|:---|:---|
 | since 2025 | Chair, Department of Mathematics | Allen University |
 | since 2023 | Assistant Professor of Mathematics | Allen University |
-| 2023 | Visiting Assistant Professor. Research on the stochastic DICE model, reinforcement learning and portfolio optimization | North Park University, Chicago |
-| 2021 to 2023 | Postdoctoral Research Associate, Applied Mathematics. Research on the stochastic DICE model, reinforcement learning and portfolio optimization | Illinois Institute of Technology, Chicago |
+| 2023 | Visiting Assistant Professor of Mathematics | North Park University, Chicago |
+| 2021 to 2023 | Postdoctoral Research Associate, Applied Mathematics | Illinois Institute of Technology, Chicago |
 | 2021 | Ph.D. in Mathematics | The University of Texas at Dallas |
 | 2016 | Master's degree in Applied Mathematics | Université Laval, Québec |
 | 2013 | Postgraduate Diploma in Mathematics | Abdus Salam International Centre for Theoretical Physics (ICTP), Trieste |
